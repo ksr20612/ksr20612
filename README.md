@@ -7,7 +7,7 @@
   <br/>
   <br/>
   
-  <img src="https://github.com/ksr20612/ksr20612/assets/48278678/c8a5d098-6dc4-4af2-822d-443d7cddb5db" alt="Comic showing a worker shovelling stairs. He says: 'All these other kids are waiting to use the stairs. When I get through shoveling them off, then I will clear the ramp for you.' A wheelchair user replies, 'But if you shovel the ramp, we can all get in!'" width="500" height="auto" draggable="false">
+  <img src="https://ksr20612.github.io/assets/imgs/profile/272174578-c8a5d098-6dc4-4af2-822d-443d7cddb5db.webp" alt="Comic showing a worker shovelling stairs. He says: 'All these other kids are waiting to use the stairs. When I get through shoveling them off, then I will clear the ramp for you.' A wheelchair user replies, 'But if you shovel the ramp, we can all get in!'" width="500" height="auto" draggable="false">
 
 
 </div>
@@ -40,13 +40,13 @@
 <section align="center">
   <h2 align="center"> Find Me At </h2>
   <div align="center">
-    <a href="https://ksr20612.github.io/blog/" aria-label="tech blog"><img src="https://img.shields.io/badge/blog(tech)-BBDDE5?style=for-the-badge&logo=gitbook&logoColor=black" alt=""></a>
-    <a href="https://blog.naver.com/naivethan" aria-label="icbt blog"><img src="https://img.shields.io/badge/blog(iCBT)-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt=""></a>
-    <a href="https://www.linkedin.com/in/dongyeon-yu-06ab6827b/" aria-label="linked in"><img src="https://img.shields.io/badge/linkedIn-0A66C2?style=for-the-badge&logo=logmein&logoColor=white" alt=""></a>
+    <a href="https://ksr20612.github.io/blog/" aria-label="tech blog" target="_blank"><img src="https://img.shields.io/badge/blog(tech)-BBDDE5?style=for-the-badge&logo=gitbook&logoColor=black" alt=""></a>
+    <a href="https://blog.naver.com/naivethan" aria-label="icbt blog" target="_blank"><img src="https://img.shields.io/badge/blog(iCBT)-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt=""></a>
+    <a href="https://www.linkedin.com/in/dongyeon-yu-06ab6827b/" aria-label="linked-in" target="_blank"><img src="https://img.shields.io/badge/linkedIn-0A66C2?style=for-the-badge&logo=logmein&logoColor=white" alt=""></a>
   </div>
   <br/>
   <div align="center">
-    <a href="https://ksr20612.github.io/blog" aria-label="tech blog posts"><img src="https://ksr20612.github.io/blog/api/recent-posts.svg" alt="blog posts" /></a>
+    <a href="https://ksr20612.github.io/blog" aria-label="tech blog posts" target="_blank"><img src="https://ksr20612.github.io/blog/api/recent-posts.svg" alt="blog posts" /></a>
   </div>
 </section>
 
