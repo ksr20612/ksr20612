@@ -40,9 +40,10 @@
 <section align="center">
   <h2 align="center"> Find Me At </h2>
   <div align="center">
-    <a href="https://ksr20612.github.io/blog/" aria-label="tech blog" target="_blank"><img src="https://img.shields.io/badge/blog(tech)-BBDDE5?style=for-the-badge&logo=gitbook&logoColor=black" alt=""></a>
-    <a href="https://blog.naver.com/naivethan" aria-label="icbt blog" target="_blank"><img src="https://img.shields.io/badge/blog(iCBT)-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt=""></a>
-    <a href="https://www.linkedin.com/in/dongyeon-yu-06ab6827b/" aria-label="linked-in" target="_blank"><img src="https://img.shields.io/badge/linkedIn-0A66C2?style=for-the-badge&logo=logmein&logoColor=white" alt=""></a>
+    <a href="https://ksr20612.github.io/blog/" aria-label="tech blog" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/blog(tech)-BBDDE5?style=for-the-badge&logo=gitbook&logoColor=black" alt=""></a>
+    <a href="https://blog.naver.com/naivethan" aria-label="icbt blog" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/blog(iCBT)-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt=""></a>
+    <a href="https://www.linkedin.com/in/dongyeon-yu-06ab6827b/" aria-label="linked-in" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/linkedIn-0A66C2?style=for-the-badge&logo=logmein&logoColor=white" alt=""></a>
+    <a href="https://www.npmjs.com/~ksr20612" aria-label="npm packages" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"></a>
   </div>
   <br/>
   <div align="center">
