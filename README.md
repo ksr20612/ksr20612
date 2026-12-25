@@ -44,6 +44,7 @@
     <a href="https://blog.naver.com/naivethan" aria-label="icbt blog" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/blog(iCBT)-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt=""></a>
     <a href="https://www.linkedin.com/in/dongyeon-yu-06ab6827b/" aria-label="linked-in" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/linkedIn-0A66C2?style=for-the-badge&logo=logmein&logoColor=white" alt=""></a>
     <a href="https://www.npmjs.com/~ksr20612" aria-label="npm packages" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"></a>
+    <a href="https://www.npmjs.com/~connectingthedots" aria-label="npm packages" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/npm_@dotss-FFC803?style=for-the-badge&logo=npm&logoColor=white" alt="npm"></a>
   </div>
   <br/>
   <div align="center">
